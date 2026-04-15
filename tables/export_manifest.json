@@ -1,0 +1,12 @@
+{
+  "paper_positioning": "evaluation_study",
+  "exported_tables": [
+    "tables/table_dataset_screening.csv",
+    "tables/table_steam_main_comparison.csv",
+    "tables/table_steam_vs_contextual.csv",
+    "tables/table_steam_significance_vs_contextual.csv",
+    "tables/table_adressa_boundary_case.csv",
+    "tables/fig_screening_keep_vs_reject.png",
+    "tables/fig_steam_main_results.png"
+  ]
+}

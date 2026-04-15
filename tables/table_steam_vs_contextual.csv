@@ -1,0 +1,2 @@
+setting_name,monotonic_ndcg@20,contextual_ndcg@20,monotonic_fresh,contextual_fresh,monotonic_tep,contextual_tep,monotonic_ndcg_minus_contextual,monotonic_fresh_minus_contextual,monotonic_tep_minus_contextual
+steam_temporal__mf,0.5392205158036738,0.5523407468739988,0.946341463414634,0.8910569105691056,0.365302099144168,0.3970763365455312,-0.013120231070325,0.0552845528455284,-0.0317742374013632

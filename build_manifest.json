@@ -1,0 +1,41 @@
+{
+  "source_repo_name": "recsys_freshness_eval_study_repo",
+  "bundle_root_name": "recsys_freshness_eval_study_review_repo",
+  "included_text_files": [
+    "DATA.md",
+    "REPRODUCIBILITY.md",
+    "requirements.txt",
+    "analysis/export_paper_tables.py",
+    "analysis/plot_steam_main_figure.py",
+    "analysis/result_paths.py",
+    "scripts/prepare_adressa_temporal_data.py",
+    "scripts/prepare_ebnerd_temporal.py",
+    "scripts/prepare_globo_temporal.py",
+    "scripts/prepare_kuaisar_temporal.py",
+    "scripts/prepare_movielens_32m_temporal.py",
+    "scripts/prepare_steam_temporal_data.py",
+    "tables/export_manifest.json",
+    "tables/table_adressa_boundary_case.csv",
+    "tables/table_dataset_screening.csv",
+    "tables/table_steam_main_comparison.csv",
+    "tables/table_steam_significance_vs_contextual.csv",
+    "tables/table_steam_vs_contextual.csv"
+  ],
+  "included_binary_files": [
+    "tables/fig_screening_keep_vs_reject.png",
+    "tables/fig_steam_main_results.png"
+  ],
+  "included_sanitized_notebooks": [
+    "notebooks/01_screen_existing_datasets.ipynb",
+    "notebooks/02_screen_temporal_datasets.ipynb",
+    "notebooks/04_run_followup_pilots.ipynb",
+    "notebooks/05_run_news_extension_pilots.ipynb",
+    "notebooks/07_run_protocol_unification_experiments.ipynb",
+    "notebooks/08_supplementary_experiments.ipynb",
+    "notebooks/09_run_adressa_weekly_missing_baselines.ipynb"
+  ],
+  "notes": [
+    "Notebook outputs were stripped for anonymous review.",
+    "Large external artifacts remain outside Git and are referenced through RECSYS_IDEA4_DRIVE_ROOT."
+  ]
+}
